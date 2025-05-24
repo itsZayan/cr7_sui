@@ -1,0 +1,1884 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CR7 LEGACY | The Ultimate Cristiano Ronaldo Experience</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Raleway:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        /* Base Styles */
+        :root {
+            --primary: #b61c1c;
+            --secondary: #1c1c1c;
+            --accent: #f1c40f;
+            --text: #f5f5f5;
+            --background: #0e0e0e;
+            --card-bg: #1a1a1a;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--background);
+            color: var(--text);
+            overflow-x: hidden;
+            position: relative;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Raleway', sans-serif;
+            font-weight: 700;
+        }
+        
+        .cr7-gradient {
+            background: linear-gradient(135deg, var(--primary) 0%, #740e0e 100%);
+        }
+        
+        .hero-section {
+            min-height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://static01.nyt.com/images/2018/08/18/sports/18ronaldotopperPRINT/merlin_142456272_40496d66-e82a-4a33-a620-de06f0b1d233-superJumbo.jpg');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 10;
+        }
+        
+        .number-7 {
+            font-size: 24rem;
+            font-weight: 900;
+            position: absolute;
+            opacity: 0.1;
+            right: -10%;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 1;
+            color: var(--accent);
+        }
+        
+        .nav-item {
+            position: relative;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-item:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: var(--accent);
+            transition: width 0.3s ease;
+        }
+        
+        .nav-item:hover:after, .nav-item.active:after {
+            width: 100%;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+        
+        .logo span {
+            color: var(--primary);
+        }
+        
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 2.5rem;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            width: 50%;
+            height: 3px;
+            bottom: -10px;
+            left: 0;
+            background-color: var(--primary);
+        }
+        
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .stat-card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            padding: 1.5rem;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+        
+        /* Timeline CSS */
+        .timeline {
+            position: relative;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 6px;
+            background-color: var(--primary);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -3px;
+        }
+        
+        .timeline-container {
+            padding: 10px 40px;
+            position: relative;
+            background-color: inherit;
+            width: 50%;
+        }
+        
+        .timeline-container.left {
+            left: 0;
+        }
+        
+        .timeline-container.right {
+            left: 50%;
+        }
+        
+        .timeline-container::after {
+            content: '';
+            position: absolute;
+            width: 25px;
+            height: 25px;
+            right: -13px;
+            background-color: var(--background);
+            border: 4px solid var(--primary);
+            top: 20px;
+            border-radius: 50%;
+            z-index: 1;
+        }
+        
+        .timeline-container.left::after {
+            right: -13px;
+        }
+        
+        .timeline-container.right::after {
+            left: -13px;
+        }
+        
+        .timeline-content {
+            padding: 20px 30px;
+            background-color: var(--card-bg);
+            position: relative;
+            border-radius: 6px;
+        }
+        
+        /* Gallery */
+        .gallery-container {
+            position: relative;
+            width: 100%;
+            height: 600px;
+            overflow: hidden;
+        }
+        
+        /* Achievements */
+        .achievement-item {
+            display: flex;
+            margin-bottom: 1rem;
+            padding: 1rem;
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            align-items: center;
+        }
+        
+        .achievement-icon {
+            font-size: 2rem;
+            color: var(--accent);
+            margin-right: 1rem;
+        }
+        
+        /* Comparison Section */
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+        }
+        
+        .comparison-table th, .comparison-table td {
+            padding: 1rem;
+            text-align: center;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .comparison-table th {
+            background-color: var(--primary);
+            color: var(--text);
+        }
+        
+        .stat-container {
+            position: relative;
+            height: 400px;
+            margin: 2rem 0;
+        }
+        
+        /* News Section */
+        .news-card {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 2rem;
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+        
+        .news-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .news-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        .news-content {
+            padding: 1.5rem;
+        }
+        
+        .news-date {
+            font-size: 0.9rem;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        
+        /* Social Media */
+        .social-container {
+            display: flex;
+            justify-content: center;
+            margin: 2rem 0;
+        }
+        
+        .social-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            background-color: var(--card-bg);
+            color: var(--text);
+            border-radius: 50%;
+            margin: 0 10px;
+            font-size: 1.5rem;
+            transition: all 0.3s ease;
+        }
+        
+        .social-icon:hover {
+            background-color: var(--primary);
+            transform: translateY(-5px);
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--secondary);
+            padding: 4rem 0;
+            margin-top: 4rem;
+        }
+        
+        /* Swiper styles */
+        .swiper {
+            width: 100%;
+            height: 100%;
+        }
+        
+        .swiper-slide {
+            text-align: center;
+            background-position: center;
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .swiper-slide img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .swiper-pagination-bullet {
+            width: 12px;
+            height: 12px;
+            background: var(--primary);
+            opacity: 0.5;
+        }
+        
+        .swiper-pagination-bullet-active {
+            opacity: 1;
+            background: var(--primary);
+        }
+        
+        .swiper-button-next, .swiper-button-prev {
+            color: var(--primary);
+        }
+        
+        @media (max-width: 991.98px) {
+            .timeline::after {
+                left: 31px;
+            }
+            
+            .timeline-container {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+                left: 0;
+            }
+            
+            .timeline-container.right {
+                left: 0;
+            }
+            
+            .timeline-container.left::after, .timeline-container.right::after {
+                left: 18px;
+            }
+        }
+
+        @media (max-width: 767.98px) {
+            .number-7 {
+                font-size: 10rem;
+                right: 0;
+            }
+            
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+            
+            .stat-number {
+                font-size: 2rem;
+            }
+        }
+        
+        /* Smooth scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Navigation */
+        .navbar {
+            transition: all 0.4s ease;
+        }
+        
+        .navbar.scrolled {
+            background-color: var(--secondary);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Preloader */
+        .preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: var(--background);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+        
+        .loader {
+            width: 50px;
+            height: 50px;
+            border: 5px solid var(--card-bg);
+            border-radius: 50%;
+            border-top: 5px solid var(--primary);
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        /* Custom Cursor */
+        .custom-cursor {
+            position: fixed;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background-color: rgba(182, 28, 28, 0.5);
+            pointer-events: none;
+            z-index: 9999;
+            transform: translate(-50%, -50%);
+            transition: width 0.3s, height 0.3s, background-color 0.3s;
+        }
+        
+        .custom-cursor.expand {
+            width: 50px;
+            height: 50px;
+            background-color: rgba(182, 28, 28, 0.3);
+        }
+
+        /* Gallery */
+        .team-logo {
+            height: 30px;
+            width: auto;
+            margin-right: 10px;
+            filter: brightness(0) invert(1);
+        }
+        
+        .club-section {
+            position: relative;
+            background-color: var(--card-bg);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .club-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0.05;
+            object-fit: cover;
+        }
+        
+        .club-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Special Effects */
+        .text-gradient {
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .btn-cr7 {
+            background: linear-gradient(135deg, var(--primary) 0%, #740e0e 100%);
+            color: var(--text);
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        
+        .btn-cr7::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 100%;
+            background: linear-gradient(135deg, #740e0e 0%, var(--primary) 100%);
+            transition: all 0.3s ease;
+            z-index: -1;
+        }
+        
+        .btn-cr7:hover::before {
+            width: 100%;
+        }
+        
+        .btn-cr7:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        /* Progress Bars */
+        .skill-bar {
+            height: 10px;
+            background-color: var(--card-bg);
+            border-radius: 5px;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+        
+        .skill-progress {
+            height: 100%;
+            border-radius: 5px;
+            background: linear-gradient(90deg, var(--primary), #b67d28);
+            position: relative;
+        }
+        
+        .skill-percent {
+            position: absolute;
+            right: 0;
+            top: -25px;
+            font-weight: 600;
+        }
+
+        /* Mobile Menu */
+        .mobile-menu {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 80%;
+            height: 100%;
+            background-color: var(--secondary);
+            z-index: 1000;
+            transition: all 0.4s ease;
+            padding: 2rem;
+            box-shadow: -5px 0 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .mobile-menu.active {
+            right: 0;
+        }
+        
+        .close-menu {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        .mobile-nav-item {
+            margin: 1.5rem 0;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .mobile-nav-item:hover {
+            color: var(--primary);
+        }
+
+        /* Make the site more continuous for PDF export */
+        .section {
+            margin-bottom: 0;
+            padding: 5rem 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="loader"></div>
+    </div>
+    
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="cursor"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar fixed-top py-4 px-5 z-50 transition duration-300" id="navbar">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="#hero" class="logo">CR7<span>LEGACY</span></a>
+            
+            <div class="hidden lg:flex space-x-8">
+                <a href="#about" class="nav-item">About</a>
+                <a href="#career" class="nav-item">Career</a>
+                <a href="#gallery" class="nav-item">Gallery</a>
+                <a href="#stats" class="nav-item">Stats</a>
+                <a href="#comparison" class="nav-item">Comparison</a>
+                <a href="#news" class="nav-item">News</a>
+                <a href="#timeline" class="nav-item">Timeline</a>
+            </div>
+            
+            <div class="lg:hidden">
+                <i class="fas fa-bars text-2xl cursor-pointer" id="menu-toggle"></i>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <i class="fas fa-times close-menu" id="close-menu"></i>
+        <div class="flex flex-col mt-16">
+            <a href="#hero" class="mobile-nav-item">Home</a>
+            <a href="#about" class="mobile-nav-item">About</a>
+            <a href="#career" class="mobile-nav-item">Career</a>
+            <a href="#gallery" class="mobile-nav-item">Gallery</a>
+            <a href="#stats" class="mobile-nav-item">Stats</a>
+            <a href="#comparison" class="mobile-nav-item">Comparison</a>
+            <a href="#news" class="mobile-nav-item">News</a>
+            <a href="#timeline" class="mobile-nav-item">Timeline</a>
+        </div>
+    </div>
+    
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section flex items-center">
+        <div class="container mx-auto px-4">
+            <div class="hero-content">
+                <div data-aos="fade-right" data-aos-duration="1000">
+                    <h1 class="text-6xl md:text-8xl font-black mb-4">CRISTIANO <span class="text-gradient">RONALDO</span></h1>
+                    <p class="text-xl md:text-2xl mb-8 max-w-3xl">The Ultimate Legacy of Football's Greatest Icon</p>
+                    <a href="#about" class="btn-cr7">DISCOVER LEGEND</a>
+                </div>
+            </div>
+            <div class="number-7">7</div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section id="about" class="section py-20 bg-gradient-to-b from-black to-gray-900">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row items-center">
+                <div class="lg:w-1/2 mb-10 lg:mb-0" data-aos="fade-right" data-aos-duration="1000">
+                    <h2 class="section-title text-4xl">THE LEGEND</h2>
+                    <p class="mb-6 text-lg">Cristiano Ronaldo dos Santos Aveiro (born 5 February 1985) is a Portuguese professional footballer who plays as a forward for and captains both Saudi Pro League club Al Nassr and the Portugal national team.</p>
+                    <p class="mb-6">Widely regarded as one of the greatest players of all time, Ronaldo has won 33 trophies in his career, including seven league titles, five UEFA Champions Leagues, and the UEFA European Championship. He holds the records for most appearances (183), goals (140), and assists (42) in the Champions League, most goals in the European Championship (14), and most international goals by a male player (128).</p>
+                    <p>Ronaldo has won five Ballon d'Or awards, which is the joint-most for any European player, and four European Golden Shoes, the most by a European player. He is one of the few players to have made over 1,100 professional career appearances, and has scored over 800 official senior career goals for club and country.</p>
+                </div>
+                <div class="lg:w-1/2 lg:pl-10" data-aos="fade-left" data-aos-duration="1000">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Cristiano_Ronaldo_playing_for_Al_Nassr_FC_against_Persepolis%2C_September_2023_%28cropped%29.jpg/640px-Cristiano_Ronaldo_playing_for_Al_Nassr_FC_against_Persepolis%2C_September_2023_%28cropped%29.jpg" alt="Cristiano Ronaldo" class="w-full rounded-lg shadow-2xl">
+                </div>
+            </div>
+            
+            <div class="mt-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-number" id="goals-counter">837</div>
+                    <p class="text-lg">Career Goals</p>
+                </div>
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-number" id="trophies-counter">33</div>
+                    <p class="text-lg">Major Trophies</p>
+                </div>
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-number" id="international-counter">128</div>
+                    <p class="text-lg">International Goals</p>
+                </div>
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="stat-number" id="ballon-counter">5</div>
+                    <p class="text-lg">Ballon d'Or</p>
+                </div>
+            </div>
+            
+            <div class="mt-20">
+                <h3 class="text-3xl font-bold mb-6" data-aos="fade-right">Skills & Attributes</h3>
+                <div class="mb-8" data-aos="fade-up">
+                    <div class="flex justify-between mb-2">
+                        <span>Finishing</span>
+                        <span class="skill-percent">95%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 95%"></div>
+                    </div>
+                </div>
+                <div class="mb-8" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex justify-between mb-2">
+                        <span>Pace & Speed</span>
+                        <span class="skill-percent">92%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 92%"></div>
+                    </div>
+                </div>
+                <div class="mb-8" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex justify-between mb-2">
+                        <span>Free Kicks</span>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 90%"></div>
+                    </div>
+                </div>
+                <div class="mb-8" data-aos="fade-up" data-aos-delay="300">
+                    <div class="flex justify-between mb-2">
+                        <span>Aerial Ability</span>
+                        <span class="skill-percent">96%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 96%"></div>
+                    </div>
+                </div>
+                <div class="mb-8" data-aos="fade-up" data-aos-delay="400">
+                    <div class="flex justify-between mb-2">
+                        <span>Dribbling</span>
+                        <span class="skill-percent">88%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 88%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Career Section -->
+    <section id="career" class="section py-20">
+        <div class="container mx-auto px-4">
+            <h2 class="section-title text-4xl text-center" data-aos="fade-up">LEGENDARY CAREER</h2>
+            <p class="text-center mb-16 max-w-3xl mx-auto" data-aos="fade-up">From his humble beginnings in Madeira to becoming one of the greatest footballers of all time, Cristiano Ronaldo's journey has been nothing short of extraordinary.</p>
+            
+            <div class="club-section" data-aos="fade-up">
+                <img src="https://assets.manutd.com/AssetPicker/images/0/0/10/126/687707/Legends-Profile_Cristiano-Ronaldo1523460877263.jpg" alt="Manchester United Background" class="club-bg">
+                <div class="club-content">
+                    <div class="flex items-center mb-4">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg" alt="Manchester United" class="team-logo">
+                        <h3 class="text-2xl font-bold">Manchester United (2003-2009, 2021-2022)</h3>
+                    </div>
+                    <p class="mb-4">Ronaldo joined Manchester United in 2003 from Sporting CP, becoming the first Portuguese player to sign for the club. During his first spell at Old Trafford, he transformed from a tricky winger into one of the most formidable forwards in world football.</p>
+                    <p class="mb-6">Under the guidance of Sir Alex Ferguson, Ronaldo won three Premier League titles, one FA Cup, two League Cups, one Champions League, and his first Ballon d'Or in 2008. His incredible 42-goal season in 2007-08 remains one of the greatest individual campaigns in Premier League history.</p>
+                    <p>Ronaldo returned to Manchester United in 2021 after spells at Real Madrid and Juventus, showcasing his enduring class by scoring 24 goals in all competitions during the 2021-22 season despite the team's overall struggles.</p>
+                    <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div class="bg-black bg-opacity-50 p-4 rounded">
+                            <h4 class="text-xl font-bold mb-2">Appearances</h4>
+                            <p class="text-3xl font-bold text-primary">346</p>
+                        </div>
+                        <div class="bg-black bg-opacity-50 p-4 rounded">
+                            <h4 class="text-xl font-bold mb-2">Goals</h4>
+                            <p class="text-3xl font-bold text-primary">145</p>
+                        </div>
+                        <div class="bg-black bg-opacity-50 p-4 rounded">
+                            <h4 class="text-xl font-bold mb-2">Trophies</h4>
+                            <p class="text-3xl font-bold text-primary">9</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="club-section mt-10" data-aos="fade-up">
+                <img src="https://www.realmadrid.com/en-US/the-club/history/football-legends/cristiano-ronaldo-dos-santos-aveiro" alt="Real Madrid Background" class="club-bg">
+                <div class="club-content">
+                    <div class="flex items-center mb-4">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/5/56/Real_Madrid_CF.svg" alt="Real Madrid" class="team-logo">
+                        <h3 class="text-2xl font-bold">Real Madrid (2009-2018)</h3>
+                    </div>
+                    <p class="mb-4">Ronaldo's move to Real Madrid in 2009 for a then-world record fee of £80 million marked the beginning of an extraordinary era. His rivalry with Barcelona's Lionel Messi pushed both players to unprecedented heights.</p>
+                    <p class="mb-6">At Real Madrid, Ronaldo transformed into an unstoppable goal-scoring machine, becoming the club's all-time leading scorer with 450 goals in just 438 appearances. He won four Champions League titles with the club, including an unprecedented three in a row from 2016 to 2018.</p>
+                    <p>His time at Real Madrid saw him win four Ballon d'Or awards, two La Liga titles, two Copa del Rey trophies, and establish numerous scoring records that may never be broken.</p>
+                    <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div class="bg-black bg-opacity-50 p-4 rounded">
+                            <h4 class="text-xl font-bold mb-2">Appearances</h4>
+                            <p class="text-3xl font-bold text-primary">438</p>
+                        </div>
+                        <div class="bg-black bg-opacity-50 p-4 rounded">
+                            <h4 class="text-xl font-bold mb-2">Goals</h4>
+                            <p class="text-3xl font-bold text-primary">450</p>
+                        </div>
+                        <div class="bg-black bg-opacity-50 p-4 rounded">
+                            <h4 class="text-xl font-bold mb-2">Trophies</h4>
+                            <p class="text-3xl font-bold text-primary">15</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="club-section mt-10" data-aos="fade-up">
+                <img src="https://www.juventus.com/images/image/private/t_editorial_landscape_12_desktop/dev/vzueypig5xjou7yyk31s.jpg" alt="Juventus Background" class="club-bg">
+                <div class="club-content">
+                    <div class="flex items-center mb-4">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/b/bc/Juventus_FC_2017_icon_%28black%29.svg" alt="Juventus" class="team-logo">
+                        <h3 class="text-2xl font-bold">Juventus (2018-2021)</h3>
+                    </div>
+                    <p class="mb-4">Ronaldo's move to Juventus in 2018 sent shockwaves through the football world. He joined the Italian giants with the aim of helping them win the Champions League, a trophy that had eluded them since 1996.</p>
+                    <p class="mb-6">Despite not achieving European glory with Juventus, Ronaldo continued his remarkable goal-scoring form, netting 101 goals in 134 appearances. He won two Serie A titles, two Supercoppa Italiana trophies, and one Coppa Italia during his time in Turin.</p>
+                    <p>Ronaldo's time at Juventus demonstrated his ability to excel in yet another of Europe's top leagues, becoming the first player to win domestic titles in England, Spain, and Italy.</p>
+                    <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div class="bg-black bg-opacity-50 p-4 rounded">
+                            <h4 class="text-xl font-bold mb-2">Appearances</h4>
+                            <p class="text-3xl font-bold text-primary">134</p>
+                        </div>
+                        <div class="bg-black bg-opacity-50 p-4 rounded">
+                            <h4 class="text-xl font-bold mb-2">Goals</h4>
+                            <p class="text-3xl font-bold text-primary">101</p>
+                        </div>
+                        <div class="bg-black bg-opacity-50 p-4 rounded">
+                            <h4 class="text-xl font-bold mb-2">Trophies</h4>
+                            <p class="text-3xl font-bold text-primary">5</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="club-section mt-10" data-aos="fade-up">
+                <img src="https://c.files.bbci.co.uk/2700/live/0cfb5290-6460-11ef-a7d8-61cd67f3fb31.jpg" alt="Al-Nassr Background" class="club-bg">
+                <div class="club-content">
+                    <div class="flex items-center mb-4">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/a/a0/Al_Nassr_FC.svg" alt="Al-Nassr" class="team-logo">
+                        <h3 class="text-2xl font-bold">Al-Nassr (2023-Present)</h3>
+                    </div>
+                    <p class="mb-4">In December 2022, Ronaldo signed with Saudi Arabian club Al-Nassr, beginning a new chapter in his illustrious career. The move to the Saudi Pro League represented a significant shift away from European football for the Portuguese star.</p>
+                    <p class="mb-6">Despite the change in competition level, Ronaldo has continued to demonstrate his goal-scoring prowess, quickly becoming one of the league's standout performers and helping to raise its global profile significantly.</p>
+                    <p>His presence at Al-Nassr has been transformative, attracting worldwide attention to the Saudi Pro League and inspiring other high-profile players to join clubs in the region.</p>
+                    <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div class="bg-black bg-opacity-50 p-4 rounded">
+                            <h4 class="text-xl font-bold mb-2">Appearances</h4>
+                            <p class="text-3xl font-bold text-primary">75+</p>
+                        </div>
+                        <div class="bg-black bg-opacity-50 p-4 rounded">
+                            <h4 class="text-xl font-bold mb-2">Goals</h4>
+                            <p class="text-3xl font-bold text-primary">60+</p>
+                        </div>
+                        <div class="bg-black bg-opacity-50 p-4 rounded">
+                            <h4 class="text-xl font-bold mb-2">Impact</h4>
+                            <p class="text-xl font-bold text-primary">Transformative</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="club-section mt-10" data-aos="fade-up">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Flag_of_Portugal.svg/1200px-Flag_of_Portugal.svg.png" alt="Portugal Background" class="club-bg">
+                <div class="club-content">
+                    <div class="flex items-center mb-4">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/5/5f/Portuguese_Football_Federation.svg" alt="Portugal" class="team-logo">
+                        <h3 class="text-2xl font-bold">Portugal National Team (2003-Present)</h3>
+                    </div>
+                    <p class="mb-4">Ronaldo made his debut for Portugal in 2003 and has since become the country's most-capped player and all-time leading goalscorer. His dedication to his national team has been unwavering throughout his career.</p>
+                    <p class="mb-6">In 2016, Ronaldo achieved what is perhaps his most cherished accomplishment by leading Portugal to victory in the European Championship. Despite being forced off with an injury in the final against France, his leadership from the sidelines inspired his teammates to a historic triumph.</p>
+                    <p>Ronaldo added to his international success by helping Portugal win the inaugural UEFA Nations League in 2019. His international goal tally of over 120 makes him the highest-scoring male international player in football history.</p>
+                    <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div class="bg-black bg-opacity-50 p-4 rounded">
+                            <h4 class="text-xl font-bold mb-2">Appearances</h4>
+                            <p class="text-3xl font-bold text-primary">200+</p>
+                        </div>
+                        <div class="bg-black bg-opacity-50 p-4 rounded">
+                            <h4 class="text-xl font-bold mb-2">Goals</h4>
+                            <p class="text-3xl font-bold text-primary">128</p>
+                        </div>
+                        <div class="bg-black bg-opacity-50 p-4 rounded">
+                            <h4 class="text-xl font-bold mb-2">Major Trophies</h4>
+                            <p class="text-3xl font-bold text-primary">2</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Gallery Section -->
+    <section id="gallery" class="section py-20 bg-gradient-to-b from-gray-900 to-black">
+        <div class="container mx-auto px-4">
+            <h2 class="section-title text-4xl text-center" data-aos="fade-up">PHOTO GALLERY</h2>
+            <p class="text-center mb-16 max-w-3xl mx-auto" data-aos="fade-up">A visual journey through the remarkable career of Cristiano Ronaldo, capturing iconic moments, celebrations, and transformations across different clubs and eras.</p>
+            
+            <div class="mb-16">
+                <h3 class="text-2xl font-bold mb-6" data-aos="fade-right">Early Career & Manchester United</h3>
+                <div class="gallery-container" data-aos="fade-up">
+                    <div class="swiper manchesterSwiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <img src="https://assets.manutd.com/AssetPicker/images/0/0/10/126/687707/Legends-Profile_Cristiano-Ronaldo1523460877263.jpg" alt="Ronaldo at Manchester United">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="https://static.independent.co.uk/2021/08/31/13/31121801-ba737281-65cd-464d-9788-efc28f1ae4fb.jpg" alt="Ronaldo celebrating">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="https://imgresizer.eurosport.com/unsafe/1200x0/filters:format(jpeg)/origin-imgresizer.eurosport.com/2021/09/11/3216973-65894728-2560-1440.jpg" alt="Ronaldo scoring">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="https://www.si.com/.image/c_fill,w_1200,ar_1:1,f_auto,q_auto,g_auto/MTgzNDQ5NTQyMjQ5Njg2NDM0/cristiano-ronaldo-man-united-return.jpg" alt="Ronaldo posing">
+                            </div>
+                        </div>
+                        <div class="swiper-pagination"></div>
+                        <div class="swiper-button-next"></div>
+                        <div class="swiper-button-prev"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mb-16">
+                <h3 class="text-2xl font-bold mb-6" data-aos="fade-right">Real Madrid Glory</h3>
+                <div class="gallery-container" data-aos="fade-up">
+                    <div class="swiper madridSwiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <img src="https://static01.nyt.com/athletic/uploads/wp/2022/08/26062504/GettyImages-682182880-scaled.jpg" alt="Ronaldo SIUUU celebration">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="https://cdn.businessday.ng/wp-content/uploads/2025/02/ronaldo-siu-celebration-scaled.jpg" alt="Ronaldo celebrating with teammates">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="https://i.pinimg.com/736x/65/f4/5f/65f45f263c151f87e3075328ba89b711.jpg" alt="Iconic Ronaldo pose">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="https://lookaside.fbsbx.com/lookaside/crawler/threads/C-npZB1sI0q/1/image.jpg" alt="Ronaldo with Champions League trophy">
+                            </div>
+                        </div>
+                        <div class="swiper-pagination"></div>
+                        <div class="swiper-button-next"></div>
+                        <div class="swiper-button-prev"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mb-16">
+                <h3 class="text-2xl font-bold mb-6" data-aos="fade-right">Juventus & Al-Nassr</h3>
+                <div class="gallery-container" data-aos="fade-up">
+                    <div class="swiper recentSwiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <img src="https://www.juventus.com/images/image/private/t_editorial_landscape_12_desktop/dev/vzueypig5xjou7yyk31s.jpg" alt="Ronaldo at Juventus">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/7/74/Cristiano-ronaldo-juventus-2019_%28cropped%29.jpg" alt="Ronaldo in Juventus kit">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="https://c.files.bbci.co.uk/2700/live/0cfb5290-6460-11ef-a7d8-61cd67f3fb31.jpg" alt="Ronaldo at Al-Nassr">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="https://www.khaama.com/wp-content/uploads/2022/12/Ronaldo-704x880.jpg" alt="Ronaldo with Al-Nassr jersey">
+                            </div>
+                        </div>
+                        <div class="swiper-pagination"></div>
+                        <div class="swiper-button-next"></div>
+                        <div class="swiper-button-prev"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div>
+                <h3 class="text-2xl font-bold mb-6" data-aos="fade-right">Portugal National Team</h3>
+                <div class="gallery-container" data-aos="fade-up">
+                    <div class="swiper portugalSwiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <img src="https://cdn.businessday.ng/wp-content/uploads/2025/02/Cristiano-Ronaldo-Silence-Celebration.jpg" alt="Ronaldo for Portugal">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="https://s3-eu-west-2.amazonaws.com/newzimlive/wp-content/uploads/2018/09/27222307/Cristiano-Ronaldo.jpg" alt="Ronaldo celebrating for Portugal">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="https://c8.alamy.com/comp/2K15KGH/cristiano-ronaldo-celebrating-a-goal-during-the-uefa-europa-league-match-sheriff-tiraspol-vs-manchester-united-at-sheriff-sports-complex-tiraspol-republic-of-moldova-15th-september-2022-photo-by-stefan-constantinnews-images-in-tiraspol-republic-of-moldova-on-9152022-photo-by-stefan-constantinnews-imagessipa-usa-2K15KGH.jpg" alt="Ronaldo goal celebration">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="https://pbs.twimg.com/media/FvIWfCKWIAU1ab-.jpg" alt="Ronaldo with trophy">
+                            </div>
+                        </div>
+                        <div class="swiper-pagination"></div>
+                        <div class="swiper-button-next"></div>
+                        <div class="swiper-button-prev"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Stats Section -->
+    <section id="stats" class="section py-20">
+        <div class="container mx-auto px-4">
+            <h2 class="section-title text-4xl text-center" data-aos="fade-up">CAREER STATISTICS</h2>
+            <p class="text-center mb-16 max-w-3xl mx-auto" data-aos="fade-up">A comprehensive look at the remarkable numbers behind Cristiano Ronaldo's illustrious career, showcasing his incredible goal-scoring records and achievements.</p>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                <div data-aos="fade-right">
+                    <h3 class="text-2xl font-bold mb-6">Club Career Goals</h3>
+                    <div class="stat-container">
+                        <canvas id="goalsChart"></canvas>
+                    </div>
+                </div>
+                
+                <div data-aos="fade-left">
+                    <h3 class="text-2xl font-bold mb-6">Goals by Competition</h3>
+                    <div class="stat-container">
+                        <canvas id="competitionChart"></canvas>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-20">
+                <h3 class="text-2xl font-bold mb-6" data-aos="fade-up">Major Achievements</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="achievement-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="achievement-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold">5x Ballon d'Or Winner</h4>
+                            <p>2008, 2013, 2014, 2016, 2017</p>
+                        </div>
+                    </div>
+                    <div class="achievement-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="achievement-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold">5x UEFA Champions League Winner</h4>
+                            <p>2008, 2014, 2016, 2017, 2018</p>
+                        </div>
+                    </div>
+                    <div class="achievement-item" data-aos="fade-up" data-aos-delay="300">
+                        <div class="achievement-icon">
+                            <i class="fas fa-futbol"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold">All-time Champions League Top Scorer</h4>
+                            <p>140+ goals in the competition</p>
+                        </div>
+                    </div>
+                    <div class="achievement-item" data-aos="fade-up" data-aos-delay="400">
+                        <div class="achievement-icon">
+                            <i class="fas fa-flag"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold">Most International Goals in Men's Football</h4>
+                            <p>128+ goals for Portugal</p>
+                        </div>
+                    </div>
+                    <div class="achievement-item" data-aos="fade-up" data-aos-delay="500">
+                        <div class="achievement-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold">UEFA European Championship Winner</h4>
+                            <p>Led Portugal to victory in 2016</p>
+                        </div>
+                    </div>
+                    <div class="achievement-item" data-aos="fade-up" data-aos-delay="600">
+                        <div class="achievement-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold">Most Career Goals in Football History</h4>
+                            <p>837+ official goals and counting</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-20">
+                <h3 class="text-2xl font-bold mb-6" data-aos="fade-up">Notable Records</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="card p-6" data-aos="fade-up" data-aos-delay="100">
+                        <h4 class="text-xl font-bold mb-4">Champions League</h4>
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li>Most goals (140+)</li>
+                            <li>Most assists (42)</li>
+                            <li>Most appearances (183)</li>
+                            <li>Most goals in a single season (17)</li>
+                            <li>Only player to score in 3 finals</li>
+                        </ul>
+                    </div>
+                    <div class="card p-6" data-aos="fade-up" data-aos-delay="200">
+                        <h4 class="text-xl font-bold mb-4">International</h4>
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li>Most international goals (128+)</li>
+                            <li>Most European Championship goals (14)</li>
+                            <li>Most international appearances by a European (200+)</li>
+                            <li>Scored in record 5 World Cups</li>
+                            <li>Most international hat-tricks (10)</li>
+                        </ul>
+                    </div>
+                    <div class="card p-6" data-aos="fade-up" data-aos-delay="300">
+                        <h4 class="text-xl font-bold mb-4">League Records</h4>
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li>Only player to win titles in England, Spain, Italy</li>
+                            <li>Real Madrid all-time top scorer (450)</li>
+                            <li>Most La Liga hat-tricks in a season (8)</li>
+                            <li>Fastest player to reach 50, 100, 150, 200, 250 & 300 La Liga goals</li>
+                            <li>Only player to score 50+ goals in 6 consecutive seasons</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Comparison Section -->
+    <section id="comparison" class="section py-20 bg-gradient-to-b from-black to-gray-900">
+        <div class="container mx-auto px-4">
+            <h2 class="section-title text-4xl text-center" data-aos="fade-up">RONALDO VS MESSI</h2>
+            <p class="text-center mb-16 max-w-3xl mx-auto" data-aos="fade-up">The eternal debate: Comparing two of the greatest footballers of all time across various statistics, achievements, and career milestones.</p>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 mb-16">
+                <div data-aos="fade-right">
+                    <h3 class="text-2xl font-bold mb-6">Career Goals Comparison</h3>
+                    <div class="stat-container">
+                        <canvas id="comparisonChart"></canvas>
+                    </div>
+                </div>
+                
+                <div data-aos="fade-left">
+                    <h3 class="text-2xl font-bold mb-6">Career Trophies Comparison</h3>
+                    <div class="stat-container">
+                        <canvas id="trophiesChart"></canvas>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mb-16" data-aos="fade-up">
+                <h3 class="text-2xl font-bold mb-6">Head-to-Head Statistics</h3>
+                <div class="overflow-x-auto">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Statistic</th>
+                                <th>Cristiano Ronaldo</th>
+                                <th>Lionel Messi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Career Goals</td>
+                                <td>837+</td>
+                                <td>816+</td>
+                            </tr>
+                            <tr>
+                                <td>Career Assists</td>
+                                <td>238+</td>
+                                <td>361+</td>
+                            </tr>
+                            <tr>
+                                <td>Club Trophies</td>
+                                <td>31</td>
+                                <td>42</td>
+                            </tr>
+                            <tr>
+                                <td>International Trophies</td>
+                                <td>2 (EURO, Nations League)</td>
+                                <td>2 (World Cup, Copa America)</td>
+                            </tr>
+                            <tr>
+                                <td>Ballon d'Or Awards</td>
+                                <td>5</td>
+                                <td>8</td>
+                            </tr>
+                            <tr>
+                                <td>Golden Boots</td>
+                                <td>4</td>
+                                <td>6</td>
+                            </tr>
+                            <tr>
+                                <td>Champions League Titles</td>
+                                <td>5</td>
+                                <td>4</td>
+                            </tr>
+                            <tr>
+                                <td>League Titles</td>
+                                <td>7</td>
+                                <td>12</td>
+                            </tr>
+                            <tr>
+                                <td>International Goals</td>
+                                <td>128+</td>
+                                <td>106+</td>
+                            </tr>
+                            <tr>
+                                <td>Hat-tricks</td>
+                                <td>62</td>
+                                <td>57</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <div data-aos="fade-up">
+                <h3 class="text-2xl font-bold mb-6">Playing Style Comparison</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                    <div class="card p-6">
+                        <h4 class="text-xl font-bold mb-4">Cristiano Ronaldo</h4>
+                        <ul class="list-disc pl-5 space-y-3">
+                            <li><span class="font-bold">Physical Prowess:</span> Exceptional athleticism, speed, jumping ability, and physical strength</li>
+                            <li><span class="font-bold">Goal Scoring:</span> Clinical finisher with both feet and head, powerful shot from distance</li>
+                            <li><span class="font-bold">Adaptability:</span> Successfully adapted his game across multiple leagues and as he aged</li>
+                            <li><span class="font-bold">Free Kicks:</span> Known for powerful "knuckleball" technique</li>
+                            <li><span class="font-bold">Mentality:</span> Renowned for mental strength, work ethic, and competitive drive</li>
+                            <li><span class="font-bold">Evolution:</span> Transformed from tricky winger to goal-scoring machine</li>
+                        </ul>
+                    </div>
+                    <div class="card p-6">
+                        <h4 class="text-xl font-bold mb-4">Lionel Messi</h4>
+                        <ul class="list-disc pl-5 space-y-3">
+                            <li><span class="font-bold">Technical Ability:</span> Natural talent, close control, dribbling prowess, and agility</li>
+                            <li><span class="font-bold">Playmaking:</span> Exceptional vision and passing ability, creative playmaker</li>
+                            <li><span class="font-bold">Free Kicks:</span> Precision and placement over power</li>
+                            <li><span class="font-bold">Movement:</span> Creates space through intelligent positioning and movement</li>
+                            <li><span class="font-bold">Team Integration:</span> Seamlessly combines individual brilliance with team play</li>
+                            <li><span class="font-bold">Evolution:</span> Adapted from wide forward to false nine to deeper playmaker</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- News Section -->
+    <section id="news" class="section py-20">
+        <div class="container mx-auto px-4">
+            <h2 class="section-title text-4xl text-center" data-aos="fade-up">LATEST NEWS</h2>
+            <p class="text-center mb-16 max-w-3xl mx-auto" data-aos="fade-up">Stay updated with the latest news, developments, and stories about Cristiano Ronaldo both on and off the pitch.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="news-card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://www.espn.com/photo/2024/0920/r1389396_1296x729_16-9.jpg" alt="Ronaldo Al-Nassr" class="news-img">
+                    <div class="news-content">
+                        <div class="news-date">April 15, 2025</div>
+                        <h3 class="text-xl font-bold mb-3">Ronaldo Sets to Sign New Al-Nassr Contract Extension</h3>
+                        <p class="mb-4">Cristiano Ronaldo is reportedly close to signing a new contract extension with Al-Nassr, potentially keeping him at the Saudi club until he's 42 years old.</p>
+                        <a href="#" class="text-primary font-semibold hover:underline">Read More</a>
+                    </div>
+                </div>
+                
+                <div class="news-card" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/99A1/production/_132892393_gettyimages-2076391257.jpg" alt="Ronaldo Champions League" class="news-img">
+                    <div class="news-content">
+                        <div class="news-date">April 10, 2025</div>
+                        <h3 class="text-xl font-bold mb-3">Al-Nassr's Asian Champions League Journey Ends Despite Ronaldo's Efforts</h3>
+                        <p class="mb-4">Cristiano Ronaldo's dream of winning a continental title with Al-Nassr came to an end as they were eliminated from the Asian Champions League.</p>
+                        <a href="#" class="text-primary font-semibold hover:underline">Read More</a>
+                    </div>
+                </div>
+                
+                <div class="news-card" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://dailypost.ng/wp-content/uploads/2024/08/Cristiano-Ronaldo-Al-Nassr-022124.jpeg" alt="Ronaldo Future" class="news-img">
+                    <div class="news-content">
+                        <div class="news-date">April 16, 2025</div>
+                        <h3 class="text-xl font-bold mb-3">Ronaldo Makes Decision on Al-Nassr Future Amid Speculation</h3>
+                        <p class="mb-4">Despite rumors of a potential return to Europe, Cristiano Ronaldo has reportedly decided to continue his career with Al-Nassr for the foreseeable future.</p>
+                        <a href="#" class="text-primary font-semibold hover:underline">Read More</a>
+                    </div>
+                </div>
+                
+                <div class="news-card" data-aos="fade-up" data-aos-delay="400">
+                    <img src="https://img.etimg.com/thumb/width-1200,height-1200,imgsize-75790,resizemode-75,msid-113610279/news/international/us/cristiano-ronaldo-dropped-from-al-nassr-squad-heres-why.jpg" alt="Ronaldo Rested" class="news-img">
+                    <div class="news-content">
+                        <div class="news-date">April 5, 2025</div>
+                        <h3 class="text-xl font-bold mb-3">Ronaldo Rested for Upcoming Saudi Pro League Match</h3>
+                        <p class="mb-4">Al-Nassr coach has confirmed that Cristiano Ronaldo will be rested for the upcoming league match as part of the team's rotation strategy.</p>
+                        <a href="#" class="text-primary font-semibold hover:underline">Read More</a>
+                    </div>
+                </div>
+                
+                <div class="news-card" data-aos="fade-up" data-aos-delay="500">
+                    <img src="https://www.dailypioneer.com/uploads/2024/story/images/big/cristiano-ronaldo-scores-as-al-nassr-beats-defending-champion-al-ain-5-1-in-afc-cl-2024-11-06.jpg" alt="Ronaldo Goal" class="news-img">
+                    <div class="news-content">
+                        <div class="news-date">March 28, 2025</div>
+                        <h3 class="text-xl font-bold mb-3">Ronaldo Scores Spectacular Free-Kick in 5-1 Victory</h3>
+                        <p class="mb-4">Cristiano Ronaldo demonstrated his enduring class with a spectacular free-kick goal as Al-Nassr secured an impressive 5-1 victory in their recent match.</p>
+                        <a href="#" class="text-primary font-semibold hover:underline">Read More</a>
+                    </div>
+                </div>
+                
+                <div class="news-card" data-aos="fade-up" data-aos-delay="600">
+                    <img src="https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/BCDB/production/_133174384_gettyimages-1297488348.jpg" alt="Ronaldo Juventus" class="news-img">
+                    <div class="news-content">
+                        <div class="news-date">March 20, 2025</div>
+                        <h3 class="text-xl font-bold mb-3">Juventus Ordered to Pay Ronaldo €9.8m in Unpaid Wages</h3>
+                        <p class="mb-4">An Italian court has ruled that Juventus must pay Cristiano Ronaldo €9.8 million in wages that were deferred during the COVID-19 pandemic.</p>
+                        <a href="#" class="text-primary font-semibold hover:underline">Read More</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-10" data-aos="fade-up">
+                <a href="#" class="btn-cr7">VIEW ALL NEWS</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Timeline Section -->
+    <section id="timeline" class="section py-20 bg-gradient-to-b from-gray-900 to-black">
+        <div class="container mx-auto px-4">
+            <h2 class="section-title text-4xl text-center" data-aos="fade-up">CAREER TIMELINE</h2>
+            <p class="text-center mb-16 max-w-3xl mx-auto" data-aos="fade-up">Follow Cristiano Ronaldo's remarkable journey from his humble beginnings in Madeira to becoming one of the greatest footballers of all time.</p>
+            
+            <div class="timeline">
+                <div class="timeline-container left" data-aos="fade-right">
+                    <div class="timeline-content">
+                        <h3 class="text-xl font-bold mb-2">1985</h3>
+                        <p>Born on February 5 in Funchal, Madeira, Portugal to Maria Dolores dos Santos and José Dinis Aveiro.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-container right" data-aos="fade-left">
+                    <div class="timeline-content">
+                        <h3 class="text-xl font-bold mb-2">1997</h3>
+                        <p>Joins Sporting Lisbon's youth academy at age 12, moving away from his home in Madeira to pursue his football dreams.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-container left" data-aos="fade-right">
+                    <div class="timeline-content">
+                        <h3 class="text-xl font-bold mb-2">2002</h3>
+                        <p>Makes his first-team debut for Sporting Lisbon at age 17, quickly impressing with his dribbling skills and flair.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-container right" data-aos="fade-left">
+                    <div class="timeline-content">
+                        <h3 class="text-xl font-bold mb-2">2003</h3>
+                        <p>Signs with Manchester United after impressing Sir Alex Ferguson during a pre-season friendly against Sporting Lisbon.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-container left" data-aos="fade-right">
+                    <div class="timeline-content">
+                        <h3 class="text-xl font-bold mb-2">2008</h3>
+                        <p>Wins his first Ballon d'Or and Champions League title with Manchester United, scoring in the final against Chelsea.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-container right" data-aos="fade-left">
+                    <div class="timeline-content">
+                        <h3 class="text-xl font-bold mb-2">2009</h3>
+                        <p>Transfers to Real Madrid for a then-world record fee of £80 million, beginning an extraordinary chapter of his career.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-container left" data-aos="fade-right">
+                    <div class="timeline-content">
+                        <h3 class="text-xl font-bold mb-2">2013 - 2014</h3>
+                        <p>Wins his second and third Ballon d'Or awards and helps Real Madrid secure "La Decima," their 10th Champions League title.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-container right" data-aos="fade-left">
+                    <div class="timeline-content">
+                        <h3 class="text-xl font-bold mb-2">2016</h3>
+                        <p>Leads Portugal to victory in the European Championship, the country's first major international trophy.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-container left" data-aos="fade-right">
+                    <div class="timeline-content">
+                        <h3 class="text-xl font-bold mb-2">2016 - 2018</h3>
+                        <p>Wins back-to-back-to-back Champions League titles with Real Madrid, an unprecedented achievement in the modern era.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-container right" data-aos="fade-left">
+                    <div class="timeline-content">
+                        <h3 class="text-xl font-bold mb-2">2018</h3>
+                        <p>Transfers to Juventus for €100 million, seeking a new challenge in the Italian Serie A.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-container left" data-aos="fade-right">
+                    <div class="timeline-content">
+                        <h3 class="text-xl font-bold mb-2">2019</h3>
+                        <p>Helps Portugal win the inaugural UEFA Nations League, adding another international trophy to his collection.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-container right" data-aos="fade-left">
+                    <div class="timeline-content">
+                        <h3 class="text-xl font-bold mb-2">2021</h3>
+                        <p>Returns to Manchester United after 12 years, where he continues his goal-scoring prowess despite the team's struggles.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-container left" data-aos="fade-right">
+                    <div class="timeline-content">
+                        <h3 class="text-xl font-bold mb-2">2022</h3>
+                        <p>Becomes the first men's player to score at five different World Cup tournaments during the 2022 FIFA World Cup in Qatar.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-container right" data-aos="fade-left">
+                    <div class="timeline-content">
+                        <h3 class="text-xl font-bold mb-2">2023</h3>
+                        <p>Signs with Saudi Arabian club Al-Nassr, beginning a new chapter in his career and helping to raise the profile of football in the Middle East.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-container left" data-aos="fade-right">
+                    <div class="timeline-content">
+                        <h3 class="text-xl font-bold mb-2">2024</h3>
+                        <p>Becomes the first men's player to reach 900 career goals, cementing his legacy as one of football's greatest ever goal-scorers.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Social Media Section -->
+    <section class="section py-20">
+        <div class="container mx-auto px-4">
+            <h2 class="section-title text-4xl text-center" data-aos="fade-up">FOLLOW RONALDO</h2>
+            <p class="text-center mb-8 max-w-3xl mx-auto" data-aos="fade-up">Connect with Cristiano Ronaldo on his official social media channels to stay updated with his latest activities, announcements, and moments.</p>
+            
+            <div class="social-container" data-aos="fade-up">
+                <a href="https://www.instagram.com/cristiano/" target="_blank" class="social-icon">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://twitter.com/cristiano" target="_blank" class="social-icon">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="https://www.facebook.com/Cristiano" target="_blank" class="social-icon">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://www.youtube.com/@cristiano" target="_blank" class="social-icon">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/cristiano-ronaldo-21661019/" target="_blank" class="social-icon">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+            
+            <div class="mt-16 text-center" data-aos="fade-up">
+                <h3 class="text-2xl font-bold mb-6">Cristiano Ronaldo's Social Influence</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="card p-6">
+                        <i class="fab fa-instagram text-5xl mb-4 text-pink-500"></i>
+                        <h4 class="text-xl font-bold mb-2">Instagram</h4>
+                        <p class="text-4xl font-bold mb-2">600M+</p>
+                        <p>Most followed person on Instagram globally</p>
+                    </div>
+                    <div class="card p-6">
+                        <i class="fab fa-facebook-f text-5xl mb-4 text-blue-500"></i>
+                        <h4 class="text-xl font-bold mb-2">Facebook</h4>
+                        <p class="text-4xl font-bold mb-2">160M+</p>
+                        <p>One of the most liked pages on Facebook</p>
+                    </div>
+                    <div class="card p-6">
+                        <i class="fab fa-twitter text-5xl mb-4 text-blue-400"></i>
+                        <h4 class="text-xl font-bold mb-2">Twitter</h4>
+                        <p class="text-4xl font-bold mb-2">110M+</p>
+                        <p>Among the most followed accounts on Twitter</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+                <div>
+                    <h3 class="text-2xl font-bold mb-6">CR7<span class="text-primary">LEGACY</span></h3>
+                    <p class="mb-4">The definitive online destination for fans of Cristiano Ronaldo, featuring comprehensive coverage of his extraordinary career and achievements.</p>
+                    <p>© 2025 CR7 Legacy. All rights reserved.</p>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#about" class="hover:text-primary transition">About</a></li>
+                        <li><a href="#career" class="hover:text-primary transition">Career</a></li>
+                        <li><a href="#gallery" class="hover:text-primary transition">Gallery</a></li>
+                        <li><a href="#stats" class="hover:text-primary transition">Statistics</a></li>
+                        <li><a href="#comparison" class="hover:text-primary transition">Comparison</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Resources</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="hover:text-primary transition">Latest News</a></li>
+                        <li><a href="#" class="hover:text-primary transition">Media Coverage</a></li>
+                        <li><a href="#" class="hover:text-primary transition">Official Merchandise</a></li>
+                        <li><a href="#" class="hover:text-primary transition">Fan Club</a></li>
+                        <li><a href="#" class="hover:text-primary transition">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Newsletter</h3>
+                    <p class="mb-4">Subscribe to our newsletter for the latest updates on Cristiano Ronaldo.</p>
+                    <form>
+                        <div class="flex">
+                            <input type="email" placeholder="Your email" class="px-4 py-2 w-full bg-gray-800 border border-gray-700 rounded-l focus:outline-none focus:border-primary">
+                            <button type="submit" class="bg-primary px-4 py-2 rounded-r hover:bg-red-800 transition">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="mt-12 pt-8 border-t border-gray-800 text-center">
+                <p>This website is dedicated to celebrating the legacy of Cristiano Ronaldo. Not affiliated with Cristiano Ronaldo or any official organizations.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.7.1/dist/chart.min.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+        
+        // Preloader
+        $(window).on('load', function() {
+            $("#preloader").fadeOut(1000);
+        });
+        
+        // Navbar Scroll Effect
+        $(window).scroll(function() {
+            if ($(this).scrollTop() > 50) {
+                $('#navbar').addClass('scrolled');
+            } else {
+                $('#navbar').removeClass('scrolled');
+            }
+        });
+        
+        // Mobile Menu Toggle
+        $('#menu-toggle').click(function() {
+            $('#mobile-menu').addClass('active');
+        });
+        
+        $('#close-menu').click(function() {
+            $('#mobile-menu').removeClass('active');
+        });
+        
+        // Custom Cursor
+        const cursor = document.getElementById('cursor');
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+        });
+        
+        document.addEventListener('mousedown', () => {
+            cursor.classList.add('expand');
+        });
+        
+        document.addEventListener('mouseup', () => {
+            cursor.classList.remove('expand');
+        });
+        
+        // Mobile menu link click handler
+        $('.mobile-nav-item').click(function() {
+            $('#mobile-menu').removeClass('active');
+        });
+        
+        // Initialize Swiper
+        const manchesterSwiper = new Swiper('.manchesterSwiper', {
+            slidesPerView: 1,
+            spaceBetween: 30,
+            loop: true,
+            pagination: {
+                el: '.manchesterSwiper .swiper-pagination',
+                clickable: true,
+            },
+            navigation: {
+                nextEl: '.manchesterSwiper .swiper-button-next',
+                prevEl: '.manchesterSwiper .swiper-button-prev',
+            },
+            autoplay: {
+                delay: 5000,
+            },
+        });
+        
+        const madridSwiper = new Swiper('.madridSwiper', {
+            slidesPerView: 1,
+            spaceBetween: 30,
+            loop: true,
+            pagination: {
+                el: '.madridSwiper .swiper-pagination',
+                clickable: true,
+            },
+            navigation: {
+                nextEl: '.madridSwiper .swiper-button-next',
+                prevEl: '.madridSwiper .swiper-button-prev',
+            },
+            autoplay: {
+                delay: 5000,
+                disableOnInteraction: false,
+            },
+        });
+        
+        const recentSwiper = new Swiper('.recentSwiper', {
+            slidesPerView: 1,
+            spaceBetween: 30,
+            loop: true,
+            pagination: {
+                el: '.recentSwiper .swiper-pagination',
+                clickable: true,
+            },
+            navigation: {
+                nextEl: '.recentSwiper .swiper-button-next',
+                prevEl: '.recentSwiper .swiper-button-prev',
+            },
+            autoplay: {
+                delay: 5000,
+                disableOnInteraction: false,
+            },
+        });
+        
+        const portugalSwiper = new Swiper('.portugalSwiper', {
+            slidesPerView: 1,
+            spaceBetween: 30,
+            loop: true,
+            pagination: {
+                el: '.portugalSwiper .swiper-pagination',
+                clickable: true,
+            },
+            navigation: {
+                nextEl: '.portugalSwiper .swiper-button-next',
+                prevEl: '.portugalSwiper .swiper-button-prev',
+            },
+            autoplay: {
+                delay: 5000,
+                disableOnInteraction: false,
+            },
+        });
+        
+        // Chart.js Configuration
+        // Club Career Goals Chart
+        const goalsCtx = document.getElementById('goalsChart').getContext('2d');
+        const goalsChart = new Chart(goalsCtx, {
+            type: 'bar',
+            data: {
+                labels: ['Sporting CP', 'Manchester United', 'Real Madrid', 'Juventus', 'Al-Nassr'],
+                datasets: [{
+                    label: 'Goals',
+                    data: [5, 145, 450, 101, 60],
+                    backgroundColor: [
+                        'rgba(67, 160, 71, 0.7)',
+                        'rgba(211, 47, 47, 0.7)',
+                        'rgba(33, 150, 243, 0.7)',
+                        'rgba(0, 0, 0, 0.7)',
+                        'rgba(255, 193, 7, 0.7)'
+                    ],
+                    borderColor: [
+                        'rgba(67, 160, 71, 1)',
+                        'rgba(211, 47, 47, 1)',
+                        'rgba(33, 150, 243, 1)',
+                        'rgba(0, 0, 0, 1)',
+                        'rgba(255, 193, 7, 1)'
+                    ],
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        display: false
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        grid: {
+                            color: 'rgba(255, 255, 255, 0.1)'
+                        },
+                        ticks: {
+                            color: '#f5f5f5'
+                        }
+                    },
+                    x: {
+                        grid: {
+                            display: false
+                        },
+                        ticks: {
+                            color: '#f5f5f5'
+                        }
+                    }
+                }
+            }
+        });
+        
+        // Goals by Competition Chart
+        const competitionCtx = document.getElementById('competitionChart').getContext('2d');
+        const competitionChart = new Chart(competitionCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['League', 'Champions League', 'Domestic Cups', 'International', 'Other'],
+                datasets: [{
+                    label: 'Goals',
+                    data: [520, 140, 65, 128, 40],
+                    backgroundColor: [
+                        'rgba(211, 47, 47, 0.7)',
+                        'rgba(33, 150, 243, 0.7)',
+                        'rgba(67, 160, 71, 0.7)',
+                        'rgba(255, 193, 7, 0.7)',
+                        'rgba(156, 39, 176, 0.7)'
+                    ],
+                    borderColor: [
+                        'rgba(211, 47, 47, 1)',
+                        'rgba(33, 150, 243, 1)',
+                        'rgba(67, 160, 71, 1)',
+                        'rgba(255, 193, 7, 1)',
+                        'rgba(156, 39, 176, 1)'
+                    ],
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                            color: '#f5f5f5',
+                            padding: 20,
+                            font: {
+                                size: 12
+                            }
+                        }
+                    }
+                }
+            }
+        });
+        
+        // Comparison Chart
+        const comparisonCtx = document.getElementById('comparisonChart').getContext('2d');
+        const comparisonChart = new Chart(comparisonCtx, {
+            type: 'radar',
+            data: {
+                labels: ['Career Goals', 'Assists', 'International Goals', 'Club Goals', 'Champions League Goals'],
+                datasets: [{
+                    label: 'Ronaldo',
+                    data: [837, 238, 128, 709, 140],
+                    backgroundColor: 'rgba(211, 47, 47, 0.3)',
+                    borderColor: 'rgba(211, 47, 47, 1)',
+                    pointBackgroundColor: 'rgba(211, 47, 47, 1)',
+                    pointBorderColor: '#fff',
+                    pointHoverBackgroundColor: '#fff',
+                    pointHoverBorderColor: 'rgba(211, 47, 47, 1)'
+                }, {
+                    label: 'Messi',
+                    data: [816, 361, 106, 710, 129],
+                    backgroundColor: 'rgba(33, 150, 243, 0.3)',
+                    borderColor: 'rgba(33, 150, 243, 1)',
+                    pointBackgroundColor: 'rgba(33, 150, 243, 1)',
+                    pointBorderColor: '#fff',
+                    pointHoverBackgroundColor: '#fff',
+                    pointHoverBorderColor: 'rgba(33, 150, 243, 1)'
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                            color: '#f5f5f5'
+                        }
+                    }
+                },
+                scales: {
+                    r: {
+                        pointLabels: {
+                            color: '#f5f5f5'
+                        },
+                        grid: {
+                            color: 'rgba(255, 255, 255, 0.1)'
+                        },
+                        angleLines: {
+                            color: 'rgba(255, 255, 255, 0.1)'
+                        },
+                        suggestedMin: 0
+                    }
+                }
+            }
+        });
+        
+        // Trophies Chart
+        const trophiesCtx = document.getElementById('trophiesChart').getContext('2d');
+        const trophiesChart = new Chart(trophiesCtx, {
+            type: 'bar',
+            data: {
+                labels: ['League Titles', 'Champions League', 'Domestic Cups', 'International Trophies', 'Ballon d\'Or', 'Individual Awards'],
+                datasets: [{
+                    label: 'Ronaldo',
+                    data: [7, 5, 7, 2, 5, 40],
+                    backgroundColor: 'rgba(211, 47, 47, 0.7)',
+                    borderColor: 'rgba(211, 47, 47, 1)',
+                    borderWidth: 1
+                }, {
+                    label: 'Messi',
+                    data: [12, 4, 14, 2, 8, 45],
+                    backgroundColor: 'rgba(33, 150, 243, 0.7)',
+                    borderColor: 'rgba(33, 150, 243, 1)',
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                            color: '#f5f5f5'
+                        }
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        grid: {
+                            color: 'rgba(255, 255, 255, 0.1)'
+                        },
+                        ticks: {
+                            color: '#f5f5f5'
+                        }
+                    },
+                    x: {
+                        grid: {
+                            display: false
+                        },
+                        ticks: {
+                            color: '#f5f5f5'
+                        }
+                    }
+                }
+            }
+        });
+        
+        // Counter Animation
+        function animateCounter(elementId, targetNumber) {
+            const element = document.getElementById(elementId);
+            let currentNumber = 0;
+            const increment = targetNumber / 100;
+            const duration = 2000; // 2 seconds
+            const interval = duration / 100;
+            
+            const counter = setInterval(() => {
+                currentNumber += increment;
+                if (currentNumber >= targetNumber) {
+                    clearInterval(counter);
+                    currentNumber = targetNumber;
+                }
+                element.textContent = Math.floor(currentNumber);
+            }, interval);
+        }
+        
+        // Intersection Observer for counters
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounter('goals-counter', 837);
+                    animateCounter('trophies-counter', 33);
+                    animateCounter('international-counter', 128);
+                    animateCounter('ballon-counter', 5);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+        
+        observer.observe(document.getElementById('goals-counter').parentNode);
+    </script>
+</body>
+</html>
