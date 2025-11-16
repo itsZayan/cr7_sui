@@ -1,0 +1,75 @@
+name: task_manager
+description: A complete, production-ready Flutter Task Manager app with local storage.
+
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State Management - Riverpod
+  flutter_riverpod: ^2.4.0
+  riverpod_annotation: ^2.3.0
+
+  # Local Storage - SQLite & Hive
+  sqflite: ^2.3.0
+  sqflite_common_ffi: ^2.3.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.0
+  path: ^1.9.0
+
+  # Date and Time handling
+  intl: ^0.19.0
+
+  # JSON serialization
+  json_annotation: ^4.8.1
+
+  # HTTP client (if needed for future integrations)
+  http: ^1.1.0
+
+  # Connectivity check
+  connectivity_plus: ^5.0.0
+
+  # UUID generation
+  uuid: ^4.0.0
+
+  # UI Components
+  flutter_animate: ^4.2.0+1
+  shimmer: ^3.0.0
+
+  # Notifications & Local Notifications
+  flutter_local_notifications: ^14.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+  # Code generation
+  build_runner: ^2.4.0
+  riverpod_generator: ^2.3.0
+  json_serializable: ^6.7.0
+
+  # Testing
+  mocktail: ^1.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Uncomment and add custom fonts here if needed
+  # fonts:
+  #   - family: CustomFont
+  #     fonts:
+  #       - asset: assets/fonts/CustomFont-Regular.ttf
+  #       - asset: assets/fonts/CustomFont-Bold.ttf
+  #         weight: 700
